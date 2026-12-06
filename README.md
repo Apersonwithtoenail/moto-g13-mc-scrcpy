@@ -27,3 +27,12 @@ Low-latency UHID keyboard/mouse + raw USB audio launcher for playing Minecraft (
 
 ## License
 MIT
+
+## Launcher Choice: Starling vs. MojoLauncher
+
+**Starling** is the primary client for playing Minecraft on the Moto G13 (`arm64-v8a`, ~3.8 GB RAM) paired with `scrcpy` (`mc-hq`, `mc-fast`, `mc-pad`), UHID, and raw USB audio:
+
+- **Overall Performance:** Native Rust + Vulkan execution beats MojoLauncher's JVM/GL overhead across the board—smoother frame pacing, cleaner responsiveness, and much less friction on mid-range/budget mobile hardware.
+- **Launcher UI:** Clean, modern, and snappy interface with intuitive navigation for Mods, Resource Packs, Shaders, Installed packs, Settings, and Skins—making setup and tweaking effortless.
+- **Modding & Ecosystem:** Native Rust/`.hmod` and resource pack support built directly into the launcher workflow, without needing heavy Java mod stacks just to feel responsive.
+- **MojoLauncher (Fallback Only):** Kept around solely as a fallback for edge cases where standard Java `.jar` mods or specific Java-only setups are required—Starling is the clear upgrade in everyday play and UI.
