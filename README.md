@@ -1,6 +1,6 @@
 # Moto G13 Minecraft scrcpy Game Mode
 
-Low-latency UHID keyboard/mouse + raw USB audio launcher for playing Minecraft (MojoLauncher/PojavLauncher) on a rooted Moto G13 (Android 14) from Linux.
+Low-latency UHID keyboard/mouse + raw USB audio launcher for playing Minecraft via Starling (Rust/Vulkan, with MojoLauncher fallback) on a rooted Moto G13 (Android 14) from Linux.
 
 ## Features
 - **Automatic memory & swap tuning:** Runs `am kill-all`, freezes background RAM/CPU hogs (`googlequicksearchbox`, `messaging`, `com.google.android.as`), force-stops `com.motorola.ccc.ota`, drops page caches, and lowers `vm.swappiness` to `20` via Magisk root to stop `kswapd0` thrashing.
